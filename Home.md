@@ -12,7 +12,6 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### External
 
-* [CSV with Jackson 2.0](http://www.cowtowncoder.com/blog/archives/2012/03/entry_468.html)
 
 ## Artifacts
 
