@@ -1,1 +1,36 @@
-Welcome to the StaxMate wiki!
+# Jackson Dataformat: CSV
+
+## License
+
+Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+## Documentation
+
+### Javadocs for 2.x:
+
+* [[2.1 | http://FasterXML.github.com/staxmate/javadoc/2.1.0/]]
+
+### External
+
+* [CSV with Jackson 2.0](http://www.cowtowncoder.com/blog/archives/2012/03/entry_468.html)
+
+## Artifacts
+
+Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
+
+* Group id: com.fasterxml.staxmate
+* Artifact id: staxmate
+
+New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+
+Here are quick links to the central Maven repository for manual downloading:
+
+* 2.1.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.1.0/staxmate-2.1.0.jar]] 
+
+Snapshots are available from Sonatype Snapshot repository:
+
+    <snapshotRepository>
+      <id>sonatype-nexus-snapshots</id>
+      <name>Sonatype Nexus Snapshots</name>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </snapshotRepository>
