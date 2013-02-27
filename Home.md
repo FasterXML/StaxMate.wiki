@@ -8,7 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.1 | http://FasterXML.github.com/staxmate/javadoc/2.1.0/]]
+* [[2.1 | http://FasterXML.github.com/StaxMate/javadoc/2.1.0/]]
 
 ### External
 
