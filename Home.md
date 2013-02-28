@@ -12,7 +12,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Tutorials
 
-* [Tutorial](http://wiki.fasterxml.com/StaxMateTutorial)
+* [Tutorial](http://wiki.fasterxml.com/StaxMateTutorial) at FasterXML/StaxMate wiki.
 
 ## Artifacts
 
