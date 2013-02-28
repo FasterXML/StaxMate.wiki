@@ -10,8 +10,9 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 * [[2.1 | http://FasterXML.github.com/StaxMate/javadoc/2.1.0/]]
 
-### External
+### Tutorials
 
+* [Tutorial](http://wiki.fasterxml.com/StaxMateTutorial)
 
 ## Artifacts
 
