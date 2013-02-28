@@ -8,6 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [[2.2 | http://FasterXML.github.com/StaxMate/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/StaxMate/javadoc/2.1.0/]]
 
 ### Tutorials
@@ -25,6 +26,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.2.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.2.0/staxmate-2.2.0.jar]] 
 * 2.1.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.1.0/staxmate-2.1.0.jar]] 
 
 Snapshots are available from Sonatype Snapshot repository:
