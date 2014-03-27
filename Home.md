@@ -1,4 +1,4 @@
-# Jackson Dataformat: CSV
+# StaxMate
 
 ## License
 
