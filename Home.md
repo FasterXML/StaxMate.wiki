@@ -11,9 +11,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 * [[2.2 | http://FasterXML.github.com/StaxMate/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/StaxMate/javadoc/2.1.0/]]
 
-### Tutorials
+### Documentation
 
 * [Tutorial](http://wiki.fasterxml.com/StaxMateTutorial) at FasterXML/StaxMate wiki.
+* [Parsing XML with StaxMate](http://blog.palominolabs.com/2013/03/06/parsing-xml-with-java-and-staxmate/) (by [Palomino Labs](http://blog.palominolabs.com/))
 
 ## Artifacts
 
