@@ -2,7 +2,7 @@
 
 ## License
 
-Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Project is licensed under [BSD 2](../../LICENSE.txt) License.
 
 ## Documentation
 
@@ -32,8 +32,10 @@ Here are quick links to the central Maven repository for manual downloading:
 
 Snapshots are available from Sonatype Snapshot repository:
 
-    <snapshotRepository>
-      <id>sonatype-nexus-snapshots</id>
-      <name>Sonatype Nexus Snapshots</name>
-      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-    </snapshotRepository>
+```xml
+<snapshotRepository>
+  <id>sonatype-nexus-snapshots</id>
+  <name>Sonatype Nexus Snapshots</name>
+  <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</snapshotRepository>
+```
