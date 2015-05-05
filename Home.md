@@ -27,7 +27,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* 2.2.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.2.0/staxmate-2.2.0.jar]] 
+* 2.2.x: [[2.2.1 jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.2.1/staxmate-2.2.1.jar]] (released: 30-Aug-2014)
 * 2.1.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.1.0/staxmate-2.1.0.jar]] 
 
 Snapshots are available from Sonatype Snapshot repository:
