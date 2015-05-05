@@ -8,6 +8,7 @@ Project is licensed under [BSD 2](../blob/master/LICENSE.txt) License.
 
 ### Javadocs for 2.x:
 
+* [[2.3 | http://FasterXML.github.com/StaxMate/javadoc/2.3/]] (no API changes since 2.2)
 * [[2.2 | http://FasterXML.github.com/StaxMate/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/StaxMate/javadoc/2.1.0/]]
 
@@ -27,6 +28,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.3.x: [[2.3.0 jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.3.0/staxmate-2.3.0.jar]] (released: 04-May-2015)
 * 2.2.x: [[2.2.1 jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.2.1/staxmate-2.2.1.jar]] (released: 30-Aug-2014)
 * 2.1.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/staxmate/staxmate/2.1.0/staxmate-2.1.0.jar]] 
 
