@@ -2,7 +2,7 @@
 
 ## License
 
-Project is licensed under [BSD 2](../LICENSE.txt) License.
+Project is licensed under [BSD 2](../blob/master/LICENSE.txt) License.
 
 ## Documentation
 
