@@ -8,9 +8,9 @@ Project is licensed under [BSD 2](../blob/master/LICENSE.txt) License.
 
 ### Javadocs for 2.x:
 
-* [[2.3 | http://FasterXML.github.com/StaxMate/javadoc/2.3/]] (no API changes since 2.2)
-* [[2.2 | http://FasterXML.github.com/StaxMate/javadoc/2.2.0/]]
-* [[2.1 | http://FasterXML.github.com/StaxMate/javadoc/2.1.0/]]
+* [[2.3 | http://FasterXML.github.io/StaxMate/javadoc/2.3/]] (no API changes since 2.2)
+* [[2.2 | http://FasterXML.github.io/StaxMate/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.io/StaxMate/javadoc/2.1.0/]]
 
 ### Documentation
 
