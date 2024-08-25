@@ -14,7 +14,6 @@ Project is licensed under [BSD 2](../blob/master/LICENSE.txt) License.
 
 ### Documentation
 
-* [Tutorial](http://wiki.fasterxml.com/StaxMateTutorial) at FasterXML/StaxMate wiki.
 * [Parsing XML with StaxMate](http://blog.palominolabs.com/2013/03/06/parsing-xml-with-java-and-staxmate/) (by [Palomino Labs](http://blog.palominolabs.com/))
 
 ## Artifacts
